@@ -41,7 +41,7 @@ client websites and business management platforms — and deploying them on **Ve
 My work ranges from a car-wash management system and an optical-shop application
 to a fleet platform, a secure password vault and an education guidance tool.
 
-- 🔭 Building full-stack web applications with **React, Next.js, TypeScript, Node.js, HTML, CSS & JavaScript** — backed by **PostgreSQL, MySQL, Python/Django, Java and VB.NET**
+- 🔭 Building full-stack web applications with **React, Next.js, TypeScript, Angular, Node.js, HTML, CSS & JavaScript** — backed by **PostgreSQL, MySQL, Python/Django, Java, PHP and VB.NET**
 - 🏢 Creator of business platforms: **NETTOCAR Pro, OptiCloud and ILAUTO**
 - 🌐 Building client websites: **Energy+ Club, Omega-3 Cabo and Store-Bashoes**
 - 🔐 Interested in secure, practical tools — including a **zero-knowledge password vault (AES-256-GCM)**
@@ -97,6 +97,7 @@ to a fleet platform, a secure password vault and an education guidance tool.
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&amp;logo=angular&amp;logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
@@ -108,6 +109,7 @@ to a fleet platform, a secure password vault and an education guidance tool.
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/VB.NET-5C2D91?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="VB.NET" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt=".NET" />
 </p>
@@ -129,7 +131,7 @@ to a fleet platform, a secure password vault and an education guidance tool.
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
 </p>
 
-Also working with: React · Next.js · TypeScript · Node.js · Java · PostgreSQL · SQL · WinForms · REST-style web apps · Responsive design · Dashboards &amp; stock management · Browser encryption (AES-GCM)
+Also working with: React · Next.js · TypeScript · Angular · Node.js · Java · PHP · PostgreSQL · SQL · WinForms · REST-style web apps · Responsive design · Dashboards &amp; stock management · Browser encryption (AES-GCM)
 
 ---
 
@@ -241,6 +243,7 @@ ILYASS STORE — premium basketball footwear shop.
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&amp;logo=angular&amp;logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
@@ -248,6 +251,7 @@ ILYASS STORE — premium basketball footwear shop.
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/VB.NET-5C2D91?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="VB.NET" />
 </p>
 
