@@ -41,7 +41,7 @@ client websites and business management platforms — and deploying them on **Ve
 My work ranges from a car-wash management system and an optical-shop application
 to a fleet platform, a secure password vault and an education guidance tool.
 
-- 🔭 Building full-stack web applications with **React, Next.js, TypeScript, Node.js, HTML, CSS & JavaScript** — backed by **PostgreSQL, MySQL, Python/Django and VB.NET**
+- 🔭 Building full-stack web applications with **React, Next.js, TypeScript, Node.js, HTML, CSS & JavaScript** — backed by **PostgreSQL, MySQL, Python/Django, Java and VB.NET**
 - 🏢 Creator of business platforms: **NETTOCAR Pro, OptiCloud and ILAUTO**
 - 🌐 Building client websites: **Energy+ Club, Omega-3 Cabo and Store-Bashoes**
 - 🔐 Interested in secure, practical tools — including a **zero-knowledge password vault (AES-256-GCM)**
@@ -107,6 +107,7 @@ to a fleet platform, a secure password vault and an education guidance tool.
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/VB.NET-5C2D91?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="VB.NET" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt=".NET" />
 </p>
@@ -128,7 +129,7 @@ to a fleet platform, a secure password vault and an education guidance tool.
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
 </p>
 
-Also working with: React · Next.js · TypeScript · Node.js · PostgreSQL · SQL · WinForms · REST-style web apps · Responsive design · Dashboards &amp; stock management · Browser encryption (AES-GCM)
+Also working with: React · Next.js · TypeScript · Node.js · Java · PostgreSQL · SQL · WinForms · REST-style web apps · Responsive design · Dashboards &amp; stock management · Browser encryption (AES-GCM)
 
 ---
 
@@ -246,6 +247,7 @@ ILYASS STORE — premium basketball footwear shop.
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/VB.NET-5C2D91?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="VB.NET" />
 </p>
 
