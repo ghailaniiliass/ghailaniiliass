@@ -14,15 +14,14 @@
 <h1 align="center">Ghailani Iliass 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;width=560&amp;lines=Full-Stack+Developer;HTML+%2B+CSS+%2B+JavaScript;Python+%2B+Django+%2B+MySQL;VB.NET+%2B+Desktop+Applications;Deployed+on+Vercel" alt="Full-Stack Developer — HTML, CSS, JavaScript — Python, Django, MySQL — VB.NET Desktop Applications — Deployed on Vercel" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;width=560&amp;lines=Full-Stack+Developer" alt="Full-Stack Developer" />
 </p>
 
 <p align="center">
-  <strong>Building modern, practical web applications and business platforms — from idea to deployment.</strong>
+  <strong>Full-Stack Developer</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full--Stack%20Developer-0EA5E9?style=for-the-badge" alt="Full-Stack Developer" />
   <img src="https://img.shields.io/badge/Open%20To-Remote%20%26%20Freelance-brightgreen?style=for-the-badge" alt="Open to remote and freelance" />
   <img src="https://img.shields.io/badge/Based%20in-T%C3%A9touan%2C%20Morocco-111827?style=for-the-badge" alt="Based in Tetouan, Morocco" />
 </p>
