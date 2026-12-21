@@ -101,28 +101,29 @@ Modern car-wash management platform — agencies, clients, employees, services, 
 - **Stack:** VB.NET · WinForms · Microsoft Access — presented through a live web experience on Vercel
 - **Code:** [GitHub Repository](https://github.com/ghailaniiliass/nettocar) · **Live:** [nettocar.vercel.app](https://nettocar.vercel.app)
 
-### 🚙 [Ilauto](https://ilauto.vercel.app/)
+### 🚙 [Ilauto](https://ilauto-pi.vercel.app/)
 
-Car import platform — order your next car imported from Korea, end to end.
+ILAUTO fleet management platform — vehicles, rentals, contracts, invoices and maintenance in one clear dashboard.
 
-- Browse a large car catalogue with details, history and inspection reports
-- Simplified import process in 7 steps: inspection in Korea, purchase, transport and delivery
-- **Live:** [ilauto.vercel.app](https://ilauto.vercel.app/)
+- Manage your vehicle fleet, rental contracts and invoices from a single workspace
+- Track maintenance and activity with a secure sign-in space
+- **Live:** [ilauto-pi.vercel.app](https://ilauto-pi.vercel.app/)
 
-### 🔐 [Password Manager](https://password-manager-app.vercel.app/)
+### 🔐 [Password Manager](https://password-managerrr.vercel.app/)
 
-Secure vault web application to store and manage your passwords in one place.
+Vault — secure password manager with everything encrypted in your browser (AES-256-GCM).
 
-- Sign in to your vault to access your saved credentials
-- **Live:** [password-manager-app.vercel.app](https://password-manager-app.vercel.app/)
+- Zero-knowledge vault: your master password derives the encryption key and never leaves your device
+- Protected by a recovery code if you lose your master password
+- **Live:** [password-managerrr.vercel.app](https://password-managerrr.vercel.app/)
 
-### 🌅 [Horizon](https://horizon-app.vercel.app/)
+### 🌅 [Horizon](https://platform-horizon.vercel.app/)
 
-Horizon platform for independent business owners.
+Orientation platform based on Howard Gardner's multiple intelligences model.
 
-- Discover newly added courses every week
-- Sign in with Google or by email
-- **Live:** [horizon-app.vercel.app](https://horizon-app.vercel.app/)
+- 40-question test across 8 intelligences, with an instant personalized profile and charts
+- Study-track recommendations, plus dashboards for students, teachers, parents and counselors with CSV export
+- **Live:** [platform-horizon.vercel.app](https://platform-horizon.vercel.app/)
 
 ### 👟 [Store-Bashoes](https://store-bashoes.vercel.app/)
 
