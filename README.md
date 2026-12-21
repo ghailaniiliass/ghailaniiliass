@@ -18,11 +18,10 @@
 </p>
 
 <p align="center">
-  <strong>Building modern, practical web applications and business platforms — from idea to deployment.</strong>
+  <strong>Full-Stack Developer</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full--Stack%20Developer-0EA5E9?style=for-the-badge" alt="Full-Stack Developer" />
   <img src="https://img.shields.io/badge/Open%20To-Remote%20%26%20Freelance-brightgreen?style=for-the-badge" alt="Open to remote and freelance" />
   <img src="https://img.shields.io/badge/Based%20in-T%C3%A9touan%2C%20Morocco-111827?style=for-the-badge" alt="Based in Tetouan, Morocco" />
 </p>
