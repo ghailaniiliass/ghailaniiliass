@@ -41,7 +41,7 @@ client websites and business management platforms — and deploying them on **Ve
 My work ranges from a car-wash management system and an optical-shop application
 to a fleet platform, a secure password vault and an education guidance tool.
 
-- 🔭 Building full-stack web applications with **HTML, CSS, JavaScript, Python/Django and VB.NET**
+- 🔭 Building full-stack web applications with **React, Next.js, TypeScript, Node.js, HTML, CSS & JavaScript** — backed by **PostgreSQL, MySQL, Python/Django and VB.NET**
 - 🏢 Creator of business platforms: **NETTOCAR Pro, OptiCloud and ILAUTO**
 - 🌐 Building client websites: **Energy+ Club, Omega-3 Cabo and Store-Bashoes**
 - 🔐 Interested in secure, practical tools — including a **zero-knowledge password vault (AES-256-GCM)**
@@ -94,6 +94,9 @@ to a fleet platform, a secure password vault and an education guidance tool.
 
 <p align="left">
   <strong>Frontend</strong><br />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
@@ -101,6 +104,7 @@ to a fleet platform, a secure password vault and an education guidance tool.
 
 <p align="left">
   <strong>Backend &amp; Desktop</strong><br />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/VB.NET-5C2D91?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="VB.NET" />
@@ -109,6 +113,8 @@ to a fleet platform, a secure password vault and an education guidance tool.
 
 <p align="left">
   <strong>Databases</strong><br />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Microsoft%20Access-A4373A?style=flat-square&amp;logo=microsoftaccess&amp;logoColor=white" alt="Microsoft Access" />
 </p>
@@ -122,7 +128,7 @@ to a fleet platform, a secure password vault and an education guidance tool.
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
 </p>
 
-Also working with: WinForms · REST-style web apps · Responsive design · Dashboards &amp; stock management · Browser encryption (AES-GCM)
+Also working with: React · Next.js · TypeScript · Node.js · PostgreSQL · SQL · WinForms · REST-style web apps · Responsive design · Dashboards &amp; stock management · Browser encryption (AES-GCM)
 
 ---
 
@@ -232,6 +238,22 @@ ILYASS STORE — premium basketball footwear shop.
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ghailaniiliass&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Ghailani Iliass GitHub statistics" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghailaniiliass&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Most used languages" height="165" />
+</p>
+
+> Language statistics describe public repository code and do not represent overall proficiency.
+
+<p align="left">
+  <strong>Technologies in my projects:</strong><br />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/VB.NET-5C2D91?style=flat-square&amp;logo=dotnet&amp;logoColor=white" alt="VB.NET" />
 </p>
 
 ---
