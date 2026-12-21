@@ -235,13 +235,6 @@ ILYASS STORE — premium basketball footwear shop.
 
 ## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ghailaniiliass&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Ghailani Iliass GitHub statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghailaniiliass&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Most used languages" height="165" />
-</p>
-
-> Language statistics describe public repository code and do not represent overall proficiency.
-
 <p align="left">
   <strong>Technologies in my projects:</strong><br />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
