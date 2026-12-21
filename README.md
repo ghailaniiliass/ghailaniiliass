@@ -139,14 +139,12 @@ Multilingual weather dashboard with automatic geolocation and secure API handlin
 - **Stack:** React, Material UI, Axios, i18next, Vercel
 - **Code:** [GitHub Repository](https://github.com/Ibrahim-Ahidar/Weather-App)
 
-### 💼 [Portfolio](https://ibrahim-ahidar.vercel.app/)
+### 💼 [Portfolio](https://ghailaniiliass.vercel.app/)
 
-Personal portfolio showcasing full-stack projects, skills and experience.
+Personal portfolio of Ghailani Iliass, Full-Stack Developer.
 
-- React + Vite showcase with animated UI, 3D tech globe and bilingual support
-- Featured projects, services and contact sections in one polished site
-- **Stack:** React, Vite, JavaScript
-- **Code:** [GitHub Repository](https://github.com/Ibrahim-Ahidar/My-Portfolio) · **Live:** [ibrahim-ahidar.vercel.app](https://ibrahim-ahidar.vercel.app/)
+- Presents my projects, skills and experience in one place
+- **Live:** [ghailaniiliass.vercel.app](https://ghailaniiliass.vercel.app/)
 
 ### ⚡ [Energy+ Club](https://energyplusclub.vercel.app/)
 
@@ -199,7 +197,7 @@ Local, offline Chess.com-style game review powered by Stockfish in the browser.
 
 I'm available for **full-stack roles, remote opportunities, and freelance projects**. If you have an idea, a product to improve, or a technical challenge to solve, feel free to reach out.
 
-**[View my portfolio](https://ibrahim-ahidar.vercel.app/) · [GitHub Profile](https://github.com/ghailaniiliass) · [Explore Repositories](https://github.com/ghailaniiliass?tab=repositories)**
+**[View my portfolio](https://ghailaniiliass.vercel.app/) · [GitHub Profile](https://github.com/ghailaniiliass) · [Explore Repositories](https://github.com/ghailaniiliass?tab=repositories)**
 
 ---
 
