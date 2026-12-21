@@ -17,9 +17,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;width=560&amp;lines=Full-Stack+Developer" alt="Full-Stack Developer" />
 </p>
 
-<p align="center">
-  <strong>Full-Stack Developer</strong>
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20To-Remote%20%26%20Freelance-brightgreen?style=for-the-badge" alt="Open to remote and freelance" />
