@@ -139,11 +139,49 @@ Multilingual weather dashboard with automatic geolocation and secure API handlin
 - **Stack:** React, Material UI, Axios, i18next, Vercel
 - **Code:** [GitHub Repository](https://github.com/Ibrahim-Ahidar/Weather-App)
 
+### 💼 [Portfolio](https://ibrahim-ahidar.vercel.app/)
+
+Personal portfolio showcasing full-stack projects, skills and experience.
+
+- React + Vite showcase with animated UI, 3D tech globe and bilingual support
+- Featured projects, services and contact sections in one polished site
+- **Stack:** React, Vite, JavaScript
+- **Code:** [GitHub Repository](https://github.com/Ibrahim-Ahidar/My-Portfolio) · **Live:** [ibrahim-ahidar.vercel.app](https://ibrahim-ahidar.vercel.app/)
+
+### ⚡ [Energy+ Club](https://energyplusclub.vercel.app/)
+
+Interactive website for Energy+ Club gym in Tétouan, with a free 3D virtual tour of the club.
+
+- Explore training spaces (cross training, cardio, musculation, stretching) in 3D, with no registration
+- Equipment catalogue by space and muscle group, membership plans and free trial session form
+- **Live:** [energyplusclub.vercel.app](https://energyplusclub.vercel.app/)
+
+### 🐟 [Omega-3 Cabo](https://omega-3-cabo.vercel.app/)
+
+Elegant website for the Omega-3 Cabo seafood restaurant in Cabo Negro, Tétouan.
+
+- Signature menu with daily catch, gallery and restaurant story sections
+- Table reservation flow with opening hours and contact details
+- **Live:** [omega-3-cabo.vercel.app](https://omega-3-cabo.vercel.app/)
+
+### ♟️ [Chess Review](https://github.com/Ibrahim-Ahidar/chess-review-app)
+
+Local, offline Chess.com-style game review powered by Stockfish in the browser.
+
+- Move classification, accuracy score, evaluation graph and coach explanations
+- Retry mode, explore mode with variation tree, and review history saved locally (IndexedDB)
+- **Stack:** TypeScript, React, Vite, Stockfish WebAssembly, IndexedDB
+- **Code:** [GitHub Repository](https://github.com/Ibrahim-Ahidar/chess-review-app)
+
 **More projects**
 
 - 💳 [Loan Calculator](https://loan-app-jade.vercel.app/) — Interactive amortized loan calculations with reverse duration estimation. [Source](https://github.com/Ibrahim-Ahidar/Loan-app)
 - 🚗 [NettoCar](https://github.com/Ibrahim-Ahidar/NettoCar) — Desktop management system for car washes and garages using VB.NET, WinForms, and Access.
 - 🏋️ [ConnectFit](https://ibrahim-ahidar.github.io/ConnectFit/) — Responsive fitness products and coaching website built with semantic HTML, CSS, and JavaScript. [Source](https://github.com/Ibrahim-Ahidar/ConnectFit)
+- 🔐 [AuthApp](https://auth-app-ruddy-seven.vercel.app) — Authentication app with login, sign-up, authorization and authentication. [Client](https://github.com/Ibrahim-Ahidar/AuthApp-client) · [Server](https://github.com/Ibrahim-Ahidar/AuthApp-server)
+- 🎨 [HandeMade](https://hande-made.vercel.app) — Marketplace connecting artisans with customers: filtering, cart, seller dashboards with analytics and theme switching. [Source](https://github.com/Ibrahim-Ahidar/HandeMade)
+- ✅ [ToDo List](https://to-do-list-pink-nu-27.vercel.app) — Responsive React + Material UI to-do app with themes and localStorage persistence. [Source](https://github.com/Ibrahim-Ahidar/ToDo-List)
+- 📝 [ToDoList](https://todolist-three-gold.vercel.app) — My first React project: add, complete and delete tasks saved in local storage. [Source](https://github.com/Ibrahim-Ahidar/todolist)
 
 ---
 
@@ -161,7 +199,7 @@ Multilingual weather dashboard with automatic geolocation and secure API handlin
 
 I'm available for **full-stack roles, remote opportunities, and freelance projects**. If you have an idea, a product to improve, or a technical challenge to solve, feel free to reach out.
 
-**[GitHub Profile](https://github.com/ghailaniiliass) · [Explore Repositories](https://github.com/ghailaniiliass?tab=repositories) · [NETTOCAR Pro — Live](https://nettocar.vercel.app)**
+**[View my portfolio](https://ibrahim-ahidar.vercel.app/) · [GitHub Profile](https://github.com/ghailaniiliass) · [Explore Repositories](https://github.com/ghailaniiliass?tab=repositories)**
 
 ---
 
