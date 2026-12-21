@@ -58,17 +58,6 @@ Also working with: VB.NET · WinForms · Microsoft Access · Git · GitHub · Ve
 
 ## Featured Projects
 
-### 🚗 [NETTOCAR Pro](https://nettocar.vercel.app)
-
-Modern car-wash management platform — agencies, clients, employees, services, stock and statistics in one interface.
-
-- Multi-agency management with a complete CRM for clients, employees and suppliers
-- Smart stock management with alerts and real-time availability control
-- Pro dashboard with KPIs, charts and alerts to decide quickly
-- Full traceability — every stock movement is timestamped
-- **Stack:** VB.NET · WinForms · Microsoft Access — presented through a live web experience on Vercel
-- **Code:** [GitHub Repository](https://github.com/ghailaniiliass/nettocar) · **Live:** [nettocar.vercel.app](https://nettocar.vercel.app)
-
 ### 💼 [Portfolio](https://ghailaniiliass.vercel.app/)
 
 Personal portfolio of Ghailani Iliass, Full-Stack Developer.
@@ -91,6 +80,57 @@ Elegant website for the Omega-3 Cabo seafood restaurant in Cabo Negro, Tétouan.
 - Signature menu with daily catch, gallery and restaurant story sections
 - Table reservation flow with opening hours and contact details
 - **Live:** [omega-3-cabo.vercel.app](https://omega-3-cabo.vercel.app/)
+
+### 👓 [OptiCloud](https://opti-cloudapp.vercel.app/)
+
+Optical shop management application — dashboard, catalogue and stock alerts.
+
+- Catalogue management: frames (montures), lenses (verres) and contact lenses (lentilles)
+- Suppliers and brands management, with low-stock alerts to check first
+- **Stack:** Python · Django 5.2 · MySQL
+- **Code:** [GitHub Repository](https://github.com/ghailaniiliass/Opticloud) · **Live:** [opti-cloudapp.vercel.app](https://opti-cloudapp.vercel.app/)
+
+### 🚗 [NETTOCAR Pro](https://nettocar.vercel.app)
+
+Modern car-wash management platform — agencies, clients, employees, services, stock and statistics in one interface.
+
+- Multi-agency management with a complete CRM for clients, employees and suppliers
+- Smart stock management with alerts and real-time availability control
+- Pro dashboard with KPIs, charts and alerts to decide quickly
+- Full traceability — every stock movement is timestamped
+- **Stack:** VB.NET · WinForms · Microsoft Access — presented through a live web experience on Vercel
+- **Code:** [GitHub Repository](https://github.com/ghailaniiliass/nettocar) · **Live:** [nettocar.vercel.app](https://nettocar.vercel.app)
+
+### 🚙 [Ilauto](https://ilauto.vercel.app/)
+
+Car import platform — order your next car imported from Korea, end to end.
+
+- Browse a large car catalogue with details, history and inspection reports
+- Simplified import process in 7 steps: inspection in Korea, purchase, transport and delivery
+- **Live:** [ilauto.vercel.app](https://ilauto.vercel.app/)
+
+### 🔐 [Password Manager](https://password-manager-app.vercel.app/)
+
+Secure vault web application to store and manage your passwords in one place.
+
+- Sign in to your vault to access your saved credentials
+- **Live:** [password-manager-app.vercel.app](https://password-manager-app.vercel.app/)
+
+### 🌅 [Horizon](https://horizon-app.vercel.app/)
+
+Horizon platform for independent business owners.
+
+- Discover newly added courses every week
+- Sign in with Google or by email
+- **Live:** [horizon-app.vercel.app](https://horizon-app.vercel.app/)
+
+### 👟 [Store-Bashoes](https://store-bashoes.vercel.app/)
+
+ILYASS STORE — premium basketball footwear shop.
+
+- Featured basketball shoes (Kyrie, Curry, LaMello, LeBron) with prices and new-season drops
+- Product pages with colour and size options, including a size guide
+- **Live:** [store-bashoes.vercel.app](https://store-bashoes.vercel.app/)
 
 **More projects**
 
